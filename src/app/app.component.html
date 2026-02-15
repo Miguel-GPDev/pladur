@@ -1,0 +1,79 @@
+<header class="hero">
+  <nav class="topbar">
+    <div class="brand">Pladur Pro Construcciones</div>
+    <a class="phone" href="tel:607377931">Llámanos: 607 377 931</a>
+  </nav>
+
+  <div class="hero-content">
+    <p class="eyebrow">Especialistas en sistemas de pladur</p>
+    <h1>Reformas profesionales en pladur para hogares y negocios</h1>
+    <p>
+      Realizamos tabiques, techos, trasdosados e insonorizaciones con acabados limpios,
+      rápidos y garantizados.
+    </p>
+    <div class="hero-actions">
+      <a href="tel:607377931">Pedir presupuesto</a>
+      <a href="mailto:gago.import&#64;gmail.com">Enviar correo</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="services">
+    <h2>¿Qué hacemos?</h2>
+    <div class="cards">
+      <article>
+        <h3>Tabiques y divisiones</h3>
+        <p>Distribuimos espacios con soluciones de pladur resistentes y estéticas.</p>
+      </article>
+      <article>
+        <h3>Falsos techos</h3>
+        <p>Instalamos techos registrables y decorativos para viviendas y locales.</p>
+      </article>
+      <article>
+        <h3>Aislamiento acústico</h3>
+        <p>Mejoramos confort térmico y sonoro con materiales de alto rendimiento.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <h2>Nuestro equipo en obra</h2>
+    <div class="images">
+      <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80" alt="Obreros realizando trabajo de construcción interior" />
+      <img src="https://images.unsplash.com/photo-1523419409543-57c74d2a6f06?auto=format&fit=crop&w=1200&q=80" alt="Instalación profesional de paneles de yeso" />
+      <img src="https://images.unsplash.com/photo-1600566752227-8f3b4f0f3f6c?auto=format&fit=crop&w=1200&q=80" alt="Equipo de trabajadores de pladur durante una reforma" />
+    </div>
+  </section>
+
+  <section class="contact" id="contacto">
+    <div>
+      <h2>Contacto directo</h2>
+      <p>Cuéntanos tu proyecto y te responderemos con un presupuesto a medida.</p>
+      <ul>
+        <li>Email: <a href="mailto:gago.import&#64;gmail.com">gago.import&#64;gmail.com</a></li>
+        <li>Teléfono: <a href="tel:607377931">607 377 931</a></li>
+      </ul>
+    </div>
+
+    <form [formGroup]="contactForm" (ngSubmit)="sendEmail()">
+      <label>
+        Nombre
+        <input type="text" formControlName="name" placeholder="Tu nombre" />
+      </label>
+      <label>
+        Correo electrónico
+        <input type="email" formControlName="email" placeholder="tu@email.com" />
+      </label>
+      <label>
+        Teléfono
+        <input type="tel" formControlName="phone" placeholder="607 377 931" />
+      </label>
+      <label>
+        Mensaje
+        <textarea rows="5" formControlName="message" placeholder="Describe tu obra o reforma"></textarea>
+      </label>
+      <button type="submit">Enviar solicitud</button>
+    </form>
+  </section>
+</main>
