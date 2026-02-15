@@ -3,14 +3,14 @@ import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angula
 
 @Component({
   selector: 'app-root',
+  standalone: true,
   imports: [ReactiveFormsModule],
-  templateUrl: './app.html',
-  styleUrl: './app.scss'
+  templateUrl: './app.component.html',
+  styleUrl: './app.component.scss'
 })
-export class App {
-  protected readonly phone = '607 377 931';
-  protected readonly email = 'gago.import@gmail.com';
+export class AppComponent {
   protected readonly contactForm: FormGroup;
+  protected readonly email = 'gago.import@gmail.com';
 
   constructor(private readonly formBuilder: FormBuilder) {
     this.contactForm = this.formBuilder.group({
